@@ -1,0 +1,16 @@
+# Large inputs and generated artifacts — regenerate with the pipeline.
+*.pdf
+!docs/**/*.pdf
+
+# Working directory (OCR'd PDFs, per-page renders, reports).
+work/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+*.swp

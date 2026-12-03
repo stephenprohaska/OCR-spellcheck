@@ -1,0 +1,15 @@
+# Custom dictionary for pdf_spellcheck.py
+#
+# One word per line. Words listed here are NEVER flagged by pyspellchecker,
+# so use this to whitelist proper nouns, brand names, domain jargon, and
+# anything the dictionary checker would otherwise cry wolf on.
+#
+#   - Lines starting with '#' are ignored (comments).
+#   - Matching is case-insensitive.
+#   - Leave this file empty to rely purely on the built-in dictionaries.
+#
+# Example (a food/recipe document):
+#   zucchini
+#   shallot
+#   rumchata
+#   snickerdoodles

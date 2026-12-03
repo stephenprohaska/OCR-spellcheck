@@ -1,0 +1,5 @@
+# Python dependencies for pdf_spellcheck.py
+# (poppler-utils, tesseract, ocrmypdf, and codespell are installed as system
+#  packages by install_tools.sh — see that script.)
+pyspellchecker>=0.9
+ocrmypdf>=15.0
